@@ -1,0 +1,14 @@
+digraph Sequence {
+	rankdir=TB
+	Client
+	App
+	Commande
+	Paiement
+	Gestionnaire
+	Client -> App [label="Commander burger/menu"]
+	App -> Commande [label="Créer commande"]
+	App -> Paiement [label="Effectuer paiement"]
+	Paiement -> Commande [label="Valider paiement"]
+	Commande -> Gestionnaire [label="Notifier commande"]
+	Gestionnaire -> Commande [label="Changer état = Terminé"]
+}

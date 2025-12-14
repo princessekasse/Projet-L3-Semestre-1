@@ -1,0 +1,11 @@
+
+CLIENT(id_client, nom, prenom, telephone, email, password)
+GESTIONNAIRE(id_gestionnaire, nom, email, password)
+BURGER(id_burger, nom, prix, image, archive)
+MENU(id_menu, nom, image)
+COMPLEMENT(id_complement, nom, prix, image)
+ZONE(id_zone, nom, prix)
+LIVREUR(id_livreur, nom, telephone, id_zone)
+COMMANDE(id_commande, date, etat, type, id_client, id_zone)
+PAIEMENT(id_paiement, date, montant, mode, id_commande)
+MENU_BURGER(id_menu, id_burger)

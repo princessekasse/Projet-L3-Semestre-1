@@ -1,0 +1,56 @@
+digraph ClassDiagram {
+	rankdir=LR
+	Client [label="Client
+id
+nom
+prenom
+tel
+email
+password"]
+	Gestionnaire [label="Gestionnaire
+id
+nom
+email
+password"]
+	Burger [label="Burger
+id
+nom
+prix
+image
+archive"]
+	Menu [label="Menu
+id
+nom
+image"]
+	Complement [label="Complement
+id
+nom
+prix
+image"]
+	Commande [label="Commande
+id
+date
+etat
+type"]
+	Paiement [label="Paiement
+id
+date
+montant
+mode"]
+	Zone [label="Zone
+id
+nom
+prix"]
+	Livreur [label="Livreur
+id
+nom
+tel"]
+	Client -> Commande
+	Commande -> Paiement
+	Commande -> Burger
+	Commande -> Menu
+	Menu -> Burger
+	Burger -> Complement
+	Commande -> Zone
+	Zone -> Livreur
+}

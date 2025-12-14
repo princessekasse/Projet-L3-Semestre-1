@@ -1,0 +1,29 @@
+digraph UseCase {
+	rankdir=LR
+	Client [shape=ellipse]
+	Gestionnaire [shape=ellipse]
+	"Consulter catalogue"
+	"Créer compte"
+	"Se connecter"
+	"Commander burger/menu"
+	"Payer commande"
+	"Suivre commande"
+	"Gérer burgers"
+	"Gérer menus"
+	"Gérer compléments"
+	"Gérer commandes"
+	"Affecter livreur"
+	"Voir statistiques"
+	Client -> "Consulter catalogue"
+	Client -> "Créer compte"
+	Client -> "Se connecter"
+	Client -> "Commander burger/menu"
+	Client -> "Payer commande"
+	Client -> "Suivre commande"
+	Gestionnaire -> "Gérer burgers"
+	Gestionnaire -> "Gérer menus"
+	Gestionnaire -> "Gérer compléments"
+	Gestionnaire -> "Gérer commandes"
+	Gestionnaire -> "Affecter livreur"
+	Gestionnaire -> "Voir statistiques"
+}

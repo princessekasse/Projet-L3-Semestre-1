@@ -1,0 +1,13 @@
+
+Ecrans à créer sur Figma :
+- Splash Screen
+- Connexion / Inscription
+- Catalogue (Burger / Menu)
+- Détail Burger/Menu
+- Panier
+- Paiement (Wave / OM)
+- Suivi Commande
+- Dashboard Gestionnaire
+- Gestion Produits
+- Statistiques
+Maquettes respectant Mobile First.
