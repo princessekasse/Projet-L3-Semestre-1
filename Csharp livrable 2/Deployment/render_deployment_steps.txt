@@ -1,0 +1,1 @@
+Déploiement Render : connecter repo, branche csharp, créer service web, créer BD MySQL, importer SQL.

@@ -1,0 +1,1 @@
+public class Menu { public int Id; public string Nom; public string Image; }

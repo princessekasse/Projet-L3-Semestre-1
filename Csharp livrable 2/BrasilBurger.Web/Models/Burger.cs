@@ -1,0 +1,1 @@
+public class Burger { public int Id; public string Nom; public double Prix; public string Image; }

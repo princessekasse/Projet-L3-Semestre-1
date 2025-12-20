@@ -1,0 +1,1 @@
+public class Client { public int Id; public string Nom; public string Prenom; public string Telephone; public string Email; public string Password; }

@@ -1,0 +1,1 @@
+public class Commande { public int Id; public int ClientId; public string TypeCommande; public string Etat; public DateTime DateCommande; public double Total; }

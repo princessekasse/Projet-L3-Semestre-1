@@ -1,0 +1,1 @@
+using Microsoft.AspNetCore.Mvc; public class BurgerController:Controller { public IActionResult Index(){return View();} }

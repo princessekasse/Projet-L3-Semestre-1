@@ -1,0 +1,1 @@
+public class Paiement { public int Id; public int CommandeId; public double Montant; public DateTime DatePaiement; public string ModePaiement; }

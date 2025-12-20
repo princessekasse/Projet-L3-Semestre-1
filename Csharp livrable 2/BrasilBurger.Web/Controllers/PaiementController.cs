@@ -1,0 +1,1 @@
+using Microsoft.AspNetCore.Mvc; public class PaiementController:Controller { public IActionResult Payer(){return View();} }

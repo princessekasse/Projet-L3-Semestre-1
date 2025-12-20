@@ -1,0 +1,1 @@
+using Microsoft.AspNetCore.Mvc; public class CommandeController:Controller { public IActionResult Create(){return View();} public IActionResult Suivi(){return View();} }
